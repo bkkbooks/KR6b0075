@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6b0075/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西天譯經三藏朝奉大夫試光祿卿傳法大師賜紫臣施護等奉詔譯爾時世尊在舍衛國以因緣故告諸苾芻言汝等當知有三剎帝利王於三時中在於某方受王灌頂而彼三王乃至盡壽常所思念何等為三謂第一王年方少盛依灌頂法在於某方受王灌頂得灌頂已乃至盡壽常所思念又第二王功力漸大依灌頂法在於某方受王灌頂得灌頂已乃至盡壽常所思念又第三王有大威力戰勇最勝一切對敵而悉信伏以最勝故得勝安住依灌頂法在於某方受王灌頂得灌頂已乃至盡壽常所思念汝諸苾芻亦復如是於三時中在於某方作修證事乃至盡壽常所思念何等為三謂有苾芻發正信心捨家出家剃除鬚髮被袈裟衣此為第一在於某方修苾芻事乃至盡壽常所思念又有苾芻修諸勝行為證滅故斷諸集法如是知已遠塵離垢於諸法中得法眼淨此為第二在於某方修苾芻事乃至盡壽常所思念又有苾芻諸漏已盡非漏隨增心善解脫慧善解脫自智所證已得成就我生已盡梵行已立所作已辦不受後有此為第三在於某方證聖果事乃至盡壽常所思念
+  hash: sha256:c0fbf76bc30c7c8ee772bd729496d01184b49e4537519f39d4ba38a94d779ef6
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 佛說灌頂王喻經, id: KR6b0075_T_001-juan-start, juan_n: '001', jhead: 佛說灌頂王喻經}
+  - {type: 'cbeta:juan-end', offset: 386, content: 佛說灌頂王喻經, id: KR6b0075_T_001-juan-end, juan_n: '001', jhead: 佛說灌頂王喻經}
+metadata:
+  title: 灌頂王喻經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T04/T04n0218.xml
+    old_id: T04n0218
+hash: sha256:f48a46e93ed1882b498bcd0db16edccb58259d886b7fd0283bd51596ee9102aa

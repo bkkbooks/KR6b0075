@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0075/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 灌頂王喻經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T04/T04n0218.xml
+    old_id: T04n0218
+hash: sha256:b39452d806e80dde0e9a16d71fd40482f8481bced023f08737667ebb356f9904
