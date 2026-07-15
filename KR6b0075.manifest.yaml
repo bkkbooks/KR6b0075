@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6b0075/v1
 canonical_location: https://kanripo.org/bkk/KR6b0075/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 灌頂王喻經
   identifiers:
@@ -21,11 +21,21 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6b0075_000.yaml, hash: 'sha256:b39452d806e80dde0e9a16d71fd40482f8481bced023f08737667ebb356f9904'}
-  - {seq: 1, filename: KR6b0075_001.yaml, hash: 'sha256:f48a46e93ed1882b498bcd0db16edccb58259d886b7fd0283bd51596ee9102aa'}
+  - seq: 0
+    filename: KR6b0075_000.yaml
+    hash: sha256:b39452d806e80dde0e9a16d71fd40482f8481bced023f08737667ebb356f9904
+  - seq: 1
+    filename: KR6b0075_001.yaml
+    hash: sha256:f48a46e93ed1882b498bcd0db16edccb58259d886b7fd0283bd51596ee9102aa
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0075_000.markers.yaml, hash: 'sha256:27fba64453adc97d8b1b3a4a1ad806ff1bb2f4534cdff054f0816595852ce253'}
-  - {seq: 1, role: markers, filename: assets/KR6b0075_001.markers.yaml, hash: 'sha256:2716cfdbb12280aca6061f21afb7488460d291514af50653077f62940be915c2'}
+  - seq: 0
+    role: markers
+    filename: assets/KR6b0075_000.markers.yaml
+    hash: sha256:27fba64453adc97d8b1b3a4a1ad806ff1bb2f4534cdff054f0816595852ce253
+  - seq: 1
+    role: markers
+    filename: assets/KR6b0075_001.markers.yaml
+    hash: sha256:2716cfdbb12280aca6061f21afb7488460d291514af50653077f62940be915c2
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +47,4 @@ table_of_contents:
   label: 佛說灌頂王喻經
   type: juan
   level: 1
-hash: sha256:2be1f3dd9263d7f27514e21f9f5a90c1e2eabb789a9568c82431bb6a85beee81
+hash: sha256:40196cc2d14300aa6a99c446ba87810650fd18d8e25b7e9ff3e6fd87274b77d3
